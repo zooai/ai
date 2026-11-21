@@ -1,6 +1,9 @@
 <a href="https://chat.vercel.ai/">
   <img alt="ZOO AI chatbot." src="https://chat.zoolabs.io/opengraph-image.png" />
   <h1 align="center">ZOO AI Chatbot</h1>
+
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zooai/ai&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zooai/ai&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zooai/ai&ref=main&action=deploy)
+
 </a>
 
 <p align="center">
